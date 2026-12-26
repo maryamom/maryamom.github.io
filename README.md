@@ -1,3 +1,3 @@
-# Mariem Omrani portfolio
+# Moved
 
-Static site served by GitHub Pages. `index.html` is the whole site (English and French), the `photo*.jpg` files are the portrait in three sizes, and `Mariem_Omrani_CV.pdf` is the CV download.
+The portfolio now lives at https://mariem-omrani.github.io (repository `mariem-omrani/mariem-omrani.github.io`). This page redirects there.
