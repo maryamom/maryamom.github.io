@@ -205,7 +205,7 @@ const title=document.title,setLang=l=>{fr=l==='fr';document.documentElement.lang
  walk(document.body,fr?one:n=>{const w=was.get(n);if(w&&w[1]===n.nodeValue)n.nodeValue=w[0];was.delete(n)});attrs();
  lb.textContent=fr?'EN':'FR';lb.lang=fr?'en':'fr';lb.setAttribute('aria-label',fr?'View this site in English':'Voir ce site en français')};
 eye.observe(document.body,{subtree:true,childList:true,characterData:true});
-const asked=new URLSearchParams(location.search).get('lang');let kept;try{kept=localStorage.getItem('lang')}catch{}
-setLang((asked||kept)==='fr'?'fr':'en');
-lb.addEventListener('click',()=>{const l=fr?'en':'fr';setLang(l);try{localStorage.setItem('lang',l)}catch{}if(asked)try{const u=new URL(location);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch{}});
+const asked=new URLSearchParams(location.search).get('lang');
+setLang(asked==='fr'?'fr':'en');
+lb.addEventListener('click',()=>{const l=fr?'en':'fr';setLang(l);if(asked)try{const u=new URL(location);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch{}});
 }</script></body></html>
